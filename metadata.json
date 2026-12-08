@@ -1,0 +1,6 @@
+{
+  "name": "Falconzone — Men's Ethnic & Casual Wear",
+  "description": "Contemporary Bangladeshi menswear storefront offering premium katuas, zero-neck kurtas, panjabis, casual shirts, and winter jackets with nationwide cash on delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
