@@ -21,33 +21,33 @@ const CATEGORY_TILES: {
   {
     category: 'Panjabi',
     label: 'Panjabi',
-    thumb: '/src/assets/images/product_kurta_ivory_1796737295908.jpg',
+    thumb: 'assets/images/product_kurta_ivory_1796737295908.jpg',
   },
   {
     category: 'Trendy Trouser',
     label: 'Trendy Trouser',
-    thumb: '/src/assets/images/prod_trouser_collection_1796738186912.jpg',
+    thumb: 'assets/images/prod_trouser_collection_1796738186912.jpg',
   },
   {
     category: 'POLO & T-SHIRT',
     label: 'POLO & T-SHIRT',
-    thumb: '/src/assets/images/prod_stripe_shirt_1796738186594.jpg',
+    thumb: 'assets/images/prod_stripe_shirt_1796738186594.jpg',
     alignTop: true,
   },
   {
     category: 'Katua',
     label: 'Katua',
-    thumb: '/src/assets/images/product_katua_olive_1796737294277.jpg',
+    thumb: 'assets/images/product_katua_olive_1796737294277.jpg',
   },
   {
     category: 'Winter Jacket',
     label: 'Winter Jacket',
-    thumb: '/src/assets/images/product_jacket_black_1796737296518.jpg',
+    thumb: 'assets/images/product_jacket_black_1796737296518.jpg',
   },
   {
     category: 'Watches',
     label: 'Watches',
-    thumb: '/src/assets/images/prod_watch_forsining_1796738187429.jpg',
+    thumb: 'assets/images/prod_watch_forsining_1796738187429.jpg',
   },
 ];
 
@@ -79,7 +79,7 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
         <div className="col-span-4 flex items-center justify-center p-2 sm:p-4">
           <div className="relative h-24 w-full overflow-hidden border border-white/25 bg-black sm:h-32 sm:max-w-[170px]">
             <img
-              src="/src/assets/images/prod_watch_forsining_1796738187429.jpg"
+              src="assets/images/prod_watch_forsining_1796738187429.jpg"
               alt="Forsining Automatic Watch"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
@@ -114,7 +114,7 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
 
         <div className="col-span-4 h-28 overflow-hidden bg-black sm:h-40">
           <img
-            src="/src/assets/images/prod_watch_forsining_1796738187429.jpg"
+            src="assets/images/prod_watch_forsining_1796738187429.jpg"
             alt="Skeleton Steel Watch"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -256,7 +256,7 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
       >
         {[
           {
-            src: '/src/assets/images/product_katua_olive_1796737294277.jpg',
+            src: 'assets/images/product_katua_olive_1796737294277.jpg',
             alt: 'Olive Slub Katua',
             top: false,
           },
@@ -266,12 +266,12 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
             top: true,
           },
           {
-            src: '/src/assets/images/product_shirt_denim_1796737295048.jpg',
+            src: 'assets/images/product_shirt_denim_1796737295048.jpg',
             alt: 'Slate Casual Wear',
             top: false,
           },
           {
-            src: '/src/assets/images/product_kurta_ivory_1796737295908.jpg',
+            src: 'assets/images/product_kurta_ivory_1796737295908.jpg',
             alt: 'Ivory Kurta',
             top: false,
           },
@@ -346,7 +346,7 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
           </div>
           <div className="h-24 overflow-hidden bg-[#F5F3EE] sm:h-36">
             <img
-              src="/src/assets/images/product_kurta_ivory_1796737295908.jpg"
+              src="assets/images/product_kurta_ivory_1796737295908.jpg"
               alt="90s Classic Ivory Kurta"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
@@ -354,7 +354,7 @@ export const PromoAndTrustSection: React.FC<PromoAndTrustSectionProps> = ({
           </div>
           <div className="h-24 overflow-hidden bg-[#1D2942] sm:h-36">
             <img
-              src="/src/assets/images/product_panjabi_navy_1796737294519.jpg"
+              src="assets/images/product_panjabi_navy_1796737294519.jpg"
               alt="90s Classic Navy Panjabi"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
