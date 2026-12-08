@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 
 export default defineConfig(() => {
   return {
-    base: '/YOUR-REPO-NAME/',
+    base: '/FALCONZONE/',
     plugins: [
       react(),
       tailwindcss(),
